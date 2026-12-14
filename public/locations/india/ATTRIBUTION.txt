@@ -1,0 +1,7 @@
+This application uses populated-place data from the GeoNames Gazetteer.
+GeoNames data is licensed under the Creative Commons Attribution 4.0 License:
+https://creativecommons.org/licenses/by/4.0/
+Source: https://www.geonames.org/
+
+The local suggestions include current populated-place records in the GeoNames
+India extract, excluding abandoned, historical, and destroyed place records.
