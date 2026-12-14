@@ -15,3 +15,8 @@ npm run dev
 npm run build
 npm run lint
 ```
+
+## Deploy to Vercel
+
+The root `vercel.json` rewrites app routes to `index.html`, so React Router routes
+continue to work when opened directly or reloaded.
